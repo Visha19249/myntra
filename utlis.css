@@ -1,0 +1,44 @@
+.flex{
+    display: flex;
+    
+
+}
+.items-center{
+    align-items: center;
+    padding: 12px;
+}
+.justify-center{
+    justify-content: center;
+}
+.space-between{
+    justify-content: space-between;
+}
+.uppercase{
+    text-transform: uppercase;
+
+}
+.semibold{
+    font-weight: bolder;
+}
+.mx-2{
+    padding: 12px;
+    
+}
+.section1{
+    font-size: 32px;
+    font-weight: 10;
+
+}
+.homeimg{
+    width: 80vw;
+  height: auto;
+  margin-bottom: 10px;
+}
+.text{
+    font-size: large;
+    font-weight: bolder;
+    margin: auto;
+}
+.flex-wrap{
+    
+}
